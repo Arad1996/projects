@@ -1,7 +1,0 @@
-.DS_Store
-__MACOSX/
-.ipynb_checkpoints/
-*.mp4
-*.pt
-*_cache.json
-.env
