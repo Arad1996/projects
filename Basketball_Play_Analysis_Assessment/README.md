@@ -10,7 +10,6 @@ This repository is a cleaned, organized baseline of the uploaded project. The ex
 
 ```text
 .
-├── assessment/                 # Long-horizon task prompt and verifier design
 ├── artifacts/
 │   ├── benchmarks/             # Existing benchmark results
 │   ├── cache/                  # Existing embedding and LLM caches
