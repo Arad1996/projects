@@ -1,0 +1,57 @@
+HALF_CoUrT VS MAN 4 HIGH; POST UP FOR '4'
+
+STARTING SETUP (t = 0.00s)
+  Ball: player_1 at Top
+  player_1: Top
+  player_2: Left Wing
+  player_3: Right Wing
+  player_4: Right Elbow
+  player_5: Left Elbow
+
+STEPS
+Step 1
+  - player_1 dribbles from Top to Right Slot
+  State: ball = held by player_1 | screens = none
+  Positions: player_1 Right Slot, player_2 Left Wing, player_3 Right Wing, player_4 Right Elbow, player_5 Left Elbow
+
+Step 2 (3 actions at the same time)
+  - player_5 moves from Left Elbow to Nail
+  - player_2 moves from Left Wing to Left Corner
+  - player_3 moves from Right Wing to Right Corner
+  State: ball = held by player_1 | screens = none
+  Positions: player_1 Right Slot, player_2 Left Corner, player_3 Right Corner, player_4 Right Elbow, player_5 Nail
+
+Step 3
+  - player_1 dribbles from Right Slot to Right Wing
+  State: ball = held by player_1 | screens = none
+  Positions: player_1 Right Wing, player_2 Left Corner, player_3 Right Corner, player_4 Right Elbow, player_5 Nail
+
+Step 4 (2 actions at the same time)
+  - player_5 sets a screen at Nail
+  - player_4 uses player_5's screen
+  State: ball = held by player_1 | screens = player_5 at Nail
+  Positions: player_1 Right Wing, player_2 Left Corner, player_3 Right Corner, player_4 Right Elbow, player_5 Nail
+
+Step 5 (2 actions at the same time)
+  - player_4 comes off player_5's screen and goes to Nail
+  - player_4 moves from Nail to Paint
+  State: ball = held by player_1 | screens = none
+  Positions: player_1 Right Wing, player_2 Left Corner, player_3 Right Corner, player_4 Paint, player_5 Nail
+
+Step 6 (2 actions at the same time)
+  - player_1 passes the ball to player_4
+  - player_5 moves from Nail to Top
+  State: ball = in the air (pass from player_1 to player_4) | screens = none
+  Positions: player_1 Right Wing, player_2 Left Corner, player_3 Right Corner, player_4 Paint, player_5 Top
+
+Step 7
+  - player_4 catches the ball at Paint
+  State: ball = held by player_4 | screens = none
+  Positions: player_1 Right Wing, player_2 Left Corner, player_3 Right Corner, player_4 Paint, player_5 Top
+
+Step 8
+  - player_4 shoots from Paint
+  State: ball = held by player_4 | screens = none
+  Positions: player_1 Right Wing, player_2 Left Corner, player_3 Right Corner, player_4 Paint, player_5 Top
+
+END OF PLAY
