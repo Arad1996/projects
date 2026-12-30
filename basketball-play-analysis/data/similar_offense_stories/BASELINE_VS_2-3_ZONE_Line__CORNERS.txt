@@ -1,0 +1,51 @@
+STARTING SETUP (t = 0.00s)
+  Ball: player_1 at Right Block
+  player_1: Right Block
+  player_2: Left Slot
+  player_3: Right Slot
+  player_4: Nail
+  player_5: Nail
+
+STEPS
+Step 1 (2 actions at the same time)
+  - player_3 moves from Right Slot to Left Elbow
+  - player_2 moves from Left Slot to Right Slot
+  State: ball = held by player_1 | screens = none
+  Positions: player_1 Right Block, player_2 Right Slot, player_3 Left Elbow, player_4 Nail, player_5 Nail
+
+Step 2 (3 actions at the same time)
+  - player_3 moves from Left Elbow to Left Short Corner (via Left Wing)
+  - player_2 moves from Right Slot to Right Wing
+  - player_5 moves from Nail to Paint
+  State: ball = held by player_1 | screens = none
+  Positions: player_1 Right Block, player_2 Right Wing, player_3 Left Short Corner, player_4 Nail, player_5 Paint
+
+Step 3
+  - player_2 moves from Right Wing to Right Short Corner
+  State: ball = held by player_1 | screens = none
+  Positions: player_1 Right Block, player_2 Right Short Corner, player_3 Left Short Corner, player_4 Nail, player_5 Paint
+
+Step 4 (2 actions at the same time)
+  - player_2 moves from Right Short Corner to Right Corner
+  - player_4 moves from Nail to Paint
+  State: ball = held by player_1 | screens = none
+  Positions: player_1 Right Block, player_2 Right Corner, player_3 Left Short Corner, player_4 Paint, player_5 Paint
+
+Step 5
+  - player_5 moves from Paint to Left Block
+  State: ball = held by player_1 | screens = none
+  Positions: player_1 Right Block, player_2 Right Corner, player_3 Left Short Corner, player_4 Paint, player_5 Left Block
+
+Step 6 (3 actions at the same time)
+  - player_1 passes the ball to player_4
+  - player_4 catches the ball at Right Block
+  - player_4 moves from Paint to Right Block
+  State: ball = held by player_4 | screens = none
+  Positions: player_1 Right Block, player_2 Right Corner, player_3 Left Short Corner, player_4 Right Block, player_5 Left Block
+
+Step 7
+  - player_4 shoots from Right Block
+  State: ball = held by player_4 | screens = none
+  Positions: player_1 Right Block, player_2 Right Corner, player_3 Left Short Corner, player_4 Right Block, player_5 Left Block
+
+END OF PLAY
