@@ -1,0 +1,72 @@
+HALFCOUrT VS MAN 5 OUT; POST UP FOR '4'
+
+STARTING SETUP (t = 0.00s)
+  Ball: player_1 at Top
+  player_1: Top
+  player_2: Left Wing
+  player_3: Right Wing
+  player_4: Left Corner
+  player_5: Right Corner
+
+STEPS
+Step 1
+  - player_1 passes the ball to player_3
+  State: ball = in the air (pass from player_1 to player_3) | screens = none
+  Positions: player_1 Top, player_2 Left Wing, player_3 Right Wing, player_4 Left Corner, player_5 Right Corner
+
+Step 2
+  - player_3 catches the ball at Right Wing
+  State: ball = held by player_3 | screens = none
+  Positions: player_1 Top, player_2 Left Wing, player_3 Right Wing, player_4 Left Corner, player_5 Right Corner
+
+Step 3
+  - player_1 moves from Top to Nail
+  State: ball = held by player_3 | screens = none
+  Positions: player_1 Nail, player_2 Left Wing, player_3 Right Wing, player_4 Left Corner, player_5 Right Corner
+
+Step 4 (2 actions at the same time)
+  - player_1 moves from Nail to Paint
+  - player_2 moves from Left Wing to Left Slot
+  State: ball = held by player_3 | screens = none
+  Positions: player_1 Paint, player_2 Left Slot, player_3 Right Wing, player_4 Left Corner, player_5 Right Corner
+
+Step 5
+  - player_2 moves from Left Slot to Left Elbow
+  State: ball = held by player_3 | screens = none
+  Positions: player_1 Paint, player_2 Left Elbow, player_3 Right Wing, player_4 Left Corner, player_5 Right Corner
+
+Step 6 (3 actions at the same time)
+  - player_2 moves from Left Elbow to Top
+  - player_4 moves from Left Corner to Left Short Corner
+  - player_1 moves from Paint to Left Block
+  State: ball = held by player_3 | screens = none
+  Positions: player_1 Left Block, player_2 Top, player_3 Right Wing, player_4 Left Short Corner, player_5 Right Corner
+
+Step 7 (2 actions at the same time)
+  - player_1 sets a screen at Left Block
+  - player_4 uses player_1's screen
+  State: ball = held by player_3 | screens = player_1 at Left Block
+  Positions: player_1 Left Block, player_2 Top, player_3 Right Wing, player_4 Left Short Corner, player_5 Right Corner
+
+Step 8
+  - player_4 comes off player_1's screen and goes to Paint
+  State: ball = held by player_3 | screens = player_1 at Left Block
+  Positions: player_1 Left Block, player_2 Top, player_3 Right Wing, player_4 Paint, player_5 Right Corner
+
+Step 9 (2 actions at the same time)
+  - player_3 passes the ball to player_4
+  - player_4 moves from Paint to Right Block
+  State: ball = in the air (pass from player_3 to player_4) | screens = player_1 at Left Block
+  Positions: player_1 Left Block, player_2 Top, player_3 Right Wing, player_4 Right Block, player_5 Right Corner
+
+Step 10
+  - player_4 catches the ball at Right Block
+  State: ball = held by player_4 | screens = none
+  Positions: player_1 Left Block, player_2 Top, player_3 Right Wing, player_4 Right Block, player_5 Right Corner
+
+Step 11
+  - player_4 shoots from Right Block
+  State: ball = held by player_4 | screens = none
+  Positions: player_1 Left Block, player_2 Top, player_3 Right Wing, player_4 Right Block, player_5 Right Corner
+
+END OF PLAY

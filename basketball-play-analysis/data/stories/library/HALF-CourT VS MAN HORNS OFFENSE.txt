@@ -1,0 +1,65 @@
+HALF-CourT VS MAN HORNS OFFENSE
+
+STARTING SETUP (t = 0.00s)
+  Ball: player_1 at Top
+  player_1: Top
+  player_2: Right Corner
+  player_3: Left Corner
+  player_4: Left Elbow
+  player_5: Right Elbow
+
+STEPS
+Step 1
+  - player_1 dribbles from Top to Left Slot
+  State: ball = held by player_1 | screens = none
+  Positions: player_1 Left Slot, player_2 Right Corner, player_3 Left Corner, player_4 Left Elbow, player_5 Right Elbow
+
+Step 2 (2 actions at the same time)
+  - player_1 passes the ball to player_4
+  - player_4 catches the ball at Left Elbow
+  State: ball = held by player_4 | screens = none
+  Positions: player_1 Left Slot, player_2 Right Corner, player_3 Left Corner, player_4 Left Elbow, player_5 Right Elbow
+
+Step 3
+  - player_1 moves from Left Slot to Left Wing
+  State: ball = held by player_4 | screens = none
+  Positions: player_1 Left Wing, player_2 Right Corner, player_3 Left Corner, player_4 Left Elbow, player_5 Right Elbow
+
+Step 4 (2 actions at the same time)
+  - player_1 sets a screen at Left Short Corner
+  - player_1 moves from Left Wing to Left Short Corner
+  State: ball = held by player_4 | screens = player_1 at Left Short Corner
+  Positions: player_1 Left Short Corner, player_2 Right Corner, player_3 Left Corner, player_4 Left Elbow, player_5 Right Elbow
+
+Step 5
+  - player_3 uses player_1's screen
+  State: ball = held by player_4 | screens = player_1 at Left Short Corner
+  Positions: player_1 Left Short Corner, player_2 Right Corner, player_3 Left Corner, player_4 Left Elbow, player_5 Right Elbow
+
+Step 6
+  - player_3 comes off player_1's screen and goes to Left Wing
+  State: ball = held by player_4 | screens = none
+  Positions: player_1 Left Short Corner, player_2 Right Corner, player_3 Left Wing, player_4 Left Elbow, player_5 Right Elbow
+
+Step 7 (3 actions at the same time)
+  - player_5 sets a screen at Top
+  - player_3 moves from Left Wing to Left Slot
+  - player_5 moves from Right Elbow to Top
+  State: ball = held by player_4 | screens = player_5 at Top
+  Positions: player_1 Left Short Corner, player_2 Right Corner, player_3 Left Slot, player_4 Left Elbow, player_5 Top
+
+Step 8 (4 actions at the same time)
+  - player_4 passes the ball to player_3
+  - player_3 catches the ball at Left Slot
+  - player_1 moves from Left Short Corner to Left Wing
+  - player_3 dribbles from Left Slot to Top
+  State: ball = held by player_3 | screens = player_5 at Top
+  Positions: player_1 Left Wing, player_2 Right Corner, player_3 Top, player_4 Left Elbow, player_5 Top
+
+Step 9 (2 actions at the same time)
+  - player_3 (with the ball) uses player_5's screen
+  - player_3 (with the ball) comes off player_5's screen and goes to Top
+  State: ball = loose | screens = none
+  Positions: player_1 Left Wing, player_2 Right Corner, player_3 Top, player_4 Left Elbow, player_5 Top
+
+END OF PLAY

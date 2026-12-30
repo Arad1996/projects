@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+.venv/
+venv/
+artifacts/cache/*
+artifacts/tracking/*.mp4
+
+!artifacts/cache/.gitkeep
+.env.*
+__MACOSX/
+._*
+runs/
